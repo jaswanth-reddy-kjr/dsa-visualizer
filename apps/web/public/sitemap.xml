@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://dsasimulator.com/</loc></url>
+  <url><loc>https://dsasimulator.com/about</loc></url>
+  <url><loc>https://dsasimulator.com/contact</loc></url>
+  <url><loc>https://dsasimulator.com/privacy-policy</loc></url>
+  <url><loc>https://dsasimulator.com/terms-and-conditions</loc></url>
+
+  <url><loc>https://dsasimulator.com/bubble-sort</loc></url>
+  <url><loc>https://dsasimulator.com/selection-sort</loc></url>
+  <url><loc>https://dsasimulator.com/insertion-sort</loc></url>
+  <url><loc>https://dsasimulator.com/quick-sort</loc></url>
+  <url><loc>https://dsasimulator.com/merge-sort</loc></url>
+  <url><loc>https://dsasimulator.com/heap-sort</loc></url>
+
+  <url><loc>https://dsasimulator.com/bubble-sort-theory</loc></url>
+  <url><loc>https://dsasimulator.com/selection-sort-theory</loc></url>
+  <url><loc>https://dsasimulator.com/insertion-sort-theory</loc></url>
+  <url><loc>https://dsasimulator.com/quick-sort-theory</loc></url>
+  <url><loc>https://dsasimulator.com/merge-sort-theory</loc></url>
+  <url><loc>https://dsasimulator.com/heap-sort-theory</loc></url>
+
+  <url><loc>https://dsasimulator.com/sorting-algorithm-visualizer</loc></url>
+  <url><loc>https://dsasimulator.com/linked-list-simulator</loc></url>
+  <url><loc>https://dsasimulator.com/stack-visualizer</loc></url>
+  <url><loc>https://dsasimulator.com/queue-visualizer</loc></url>
+  <url><loc>https://dsasimulator.com/binary-tree-visualizer</loc></url>
+  <url><loc>https://dsasimulator.com/binary-search-tree-visualizer</loc></url>
+  <url><loc>https://dsasimulator.com/graph-visualizer</loc></url>
+  <url><loc>https://dsasimulator.com/sliding-window-visualizer</loc></url>
+  <url><loc>https://dsasimulator.com/two-pointer-visualizer</loc></url>
+  <url><loc>https://dsasimulator.com/fast-slow-pointer-visualizer</loc></url>
+  <url><loc>https://dsasimulator.com/recursion-visualizer</loc></url>
+  <url><loc>https://dsasimulator.com/dynamic-programming-visualizer</loc></url>
+  <url><loc>https://dsasimulator.com/backtracking-visualizer</loc></url>
+  <url><loc>https://dsasimulator.com/binary-search-visualizer</loc></url>
+  <url><loc>https://dsasimulator.com/trie-visualizer</loc></url>
+  <url><loc>https://dsasimulator.com/segment-tree-visualizer</loc></url>
+
+  <url><loc>https://dsasimulator.com/linear-search</loc></url>
+  <url><loc>https://dsasimulator.com/prefix-sum</loc></url>
+  <url><loc>https://dsasimulator.com/kadane</loc></url>
+  <url><loc>https://dsasimulator.com/hash-map</loc></url>
+  <url><loc>https://dsasimulator.com/hash-set</loc></url>
+  <url><loc>https://dsasimulator.com/bfs</loc></url>
+  <url><loc>https://dsasimulator.com/dfs</loc></url>
+  <url><loc>https://dsasimulator.com/dijkstra</loc></url>
+  <url><loc>https://dsasimulator.com/memoization</loc></url>
+  <url><loc>https://dsasimulator.com/huffman-coding</loc></url>
+  <url><loc>https://dsasimulator.com/heap-visualizer</loc></url>
+
+  <url><loc>https://dsasimulator.com/theory/linked-list</loc></url>
+  <url><loc>https://dsasimulator.com/theory/heap</loc></url>
+  <url><loc>https://dsasimulator.com/theory/stack</loc></url>
+  <url><loc>https://dsasimulator.com/theory/queue</loc></url>
+  <url><loc>https://dsasimulator.com/theory/trie</loc></url>
+  <url><loc>https://dsasimulator.com/theory/binary-tree</loc></url>
+  <url><loc>https://dsasimulator.com/theory/binary-search-tree</loc></url>
+  <url><loc>https://dsasimulator.com/theory/graph</loc></url>
+  <url><loc>https://dsasimulator.com/theory/segment-tree</loc></url>
+  <url><loc>https://dsasimulator.com/theory/sliding-window</loc></url>
+  <url><loc>https://dsasimulator.com/theory/two-pointers</loc></url>
+  <url><loc>https://dsasimulator.com/theory/fast-slow-pointers</loc></url>
+  <url><loc>https://dsasimulator.com/theory/recursion-trees</loc></url>
+  <url><loc>https://dsasimulator.com/theory/dynamic-programming</loc></url>
+  <url><loc>https://dsasimulator.com/theory/backtracking</loc></url>
+  <url><loc>https://dsasimulator.com/theory/sorting</loc></url>
+  <url><loc>https://dsasimulator.com/theory/binary-search</loc></url>
+
+  <url><loc>https://dsasimulator.com/linear-search-theory</loc></url>
+  <url><loc>https://dsasimulator.com/prefix-sum-theory</loc></url>
+  <url><loc>https://dsasimulator.com/kadane-theory</loc></url>
+  <url><loc>https://dsasimulator.com/hash-map-theory</loc></url>
+  <url><loc>https://dsasimulator.com/hash-set-theory</loc></url>
+  <url><loc>https://dsasimulator.com/bfs-theory</loc></url>
+  <url><loc>https://dsasimulator.com/dfs-theory</loc></url>
+  <url><loc>https://dsasimulator.com/dijkstra-theory</loc></url>
+  <url><loc>https://dsasimulator.com/memoization-theory</loc></url>
+  <url><loc>https://dsasimulator.com/huffman-coding-theory</loc></url>
+</urlset>
